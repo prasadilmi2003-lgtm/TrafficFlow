@@ -54,7 +54,7 @@ export function LoginPage() {
 
   return (
     <>
-      <h1 className="text-2xl font-semibold tracking-tight text-white">Log in</h1>
+      <h1 className="text-2xl font-semibold tracking-tight text-white">Welcome back</h1>
 
       <div role="group" aria-label="Account type" className="mt-4 grid grid-cols-2 gap-1 rounded-xl bg-white/[0.06] p-1 ring-1 ring-white/10">
         {AUDIENCES.map((option) => (
