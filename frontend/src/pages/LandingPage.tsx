@@ -38,7 +38,7 @@ const BENEFITS: Array<{ icon: ReactNode; tint: string; title: string; text: stri
 ];
 
 const STEPS = [
-  { title: 'Report', color: 'bg-orange-500', text: 'A citizen reports what happened, marks the spot on the map and can add a photo.' },
+  { title: 'RED', color: 'bg-orange-500', text: 'A citizen reports what happened, marks the spot on the map and can add a photo.' },
   { title: 'Verify', color: 'bg-blue-500', text: 'An operator reviews the report, confirms it and sets how serious it is.' },
   { title: 'Dispatch', color: 'bg-violet-600', text: 'The operator sends the right units: police, ambulance, fire service, tow truck.' },
   { title: 'Resolve', color: 'bg-emerald-500', text: 'Responders accept, head to the scene, post updates and close the incident.' },
